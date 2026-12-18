@@ -1,0 +1,22 @@
+Acme Corp Bug Bounty Program
+
+Scope
+In scope:
+  *.acme-example.com
+  api.acme-example.com
+  https://app.acme-example.com
+
+Out of scope:
+  blog.acme-example.com
+  status.acme-example.com
+  Any third-party service not owned by Acme
+
+Rules of engagement
+Automated testing is allowed, but you must not exceed 5 requests/second
+against any host. Denial-of-service testing is prohibited. Do not access,
+modify, or store data belonging to other users beyond what is necessary to
+demonstrate a vulnerability.
+
+Rewards
+We reward valid, in-scope, previously-unreported vulnerabilities. Critical
+issues up to $5000. Duplicates and out-of-scope reports are not eligible.

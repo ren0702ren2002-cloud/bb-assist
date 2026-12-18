@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.sqlite3
+.bb-assist/
+report_*.md
+.venv/

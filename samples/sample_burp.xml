@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+<items>
+  <item>
+    <url>https://api.acme-example.com/api/orders/1043</url>
+    <host>api.acme-example.com</host>
+    <method>GET</method>
+    <path>/api/orders/1043</path>
+    <status>200</status>
+    <request base64="true">R0VUIC9hcGkvb3JkZXJzLzEwNDMgSFRUUC8xLjENCkhvc3Q6IGFwaS5hY21lLWV4YW1wbGUuY29tDQpBdXRob3JpemF0aW9uOiBCZWFyZXIgdXNlckEtdG9rZW4NCkNvb2tpZTogc2Vzc2lvbj1hYmMNCg0K</request>
+    <response base64="true">SFRUUC8xLjEgMjAwIE9LDQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2pzb24NCg0KeyJvcmRlcl9pZCI6MTA0MywiZW1haWwiOiJ2aWN0aW1AYWNtZS1leGFtcGxlLmNvbSIsIm5hbWUiOiJWaWN0aW0gVXNlciIsInRvdGFsIjoxMjkuMDB9</response>
+  </item>
+  <item>
+    <url>https://app.acme-example.com/admin/users</url>
+    <host>app.acme-example.com</host>
+    <method>GET</method>
+    <path>/admin/users</path>
+    <status>200</status>
+    <request base64="true">R0VUIC9hZG1pbi91c2VycyBIVFRQLzEuMQ0KSG9zdDogYXBwLmFjbWUtZXhhbXBsZS5jb20NCkNvb2tpZTogc2Vzc2lvbj1ub3JtYWx1c2VyDQoNCg==</request>
+    <response base64="true">SFRUUC8xLjEgMjAwIE9LDQpDb250ZW50LVR5cGU6IHRleHQvaHRtbA0KDQo8aHRtbD48Ym9keT5BZG1pbiB1c2VyIGxpc3Q8L2JvZHk+PC9odG1sPg==</response>
+  </item>
+  <item>
+    <url>https://api.acme-example.com/api/debug</url>
+    <host>api.acme-example.com</host>
+    <method>GET</method>
+    <path>/api/debug</path>
+    <status>500</status>
+    <request base64="true">R0VUIC9hcGkvZGVidWcgSFRUUC8xLjENCkhvc3Q6IGFwaS5hY21lLWV4YW1wbGUuY29tDQoNCg==</request>
+    <response base64="true">SFRUUC8xLjEgNTAwIEludGVybmFsIFNlcnZlciBFcnJvcg0KDQpUcmFjZWJhY2sgKG1vc3QgcmVjZW50IGNhbGwgbGFzdCk6IEZpbGUgImFwcC5weSIsIGxpbmUgNDIKQ29ubmVjdGVkIHRvIGJhY2tlbmQgMTAuMC4zLjE0</response>
+  </item>
+  <item>
+    <url>https://app.acme-example.com/about</url>
+    <host>app.acme-example.com</host>
+    <method>GET</method>
+    <path>/about</path>
+    <status>200</status>
+    <request base64="true">R0VUIC9hYm91dCBIVFRQLzEuMQ0KSG9zdDogYXBwLmFjbWUtZXhhbXBsZS5jb20NCg0K</request>
+    <response base64="true">SFRUUC8xLjEgMjAwIE9LDQpDb250ZW50LVR5cGU6IHRleHQvaHRtbA0KDQo8aHRtbD5BYm91dCB1czwvaHRtbD4=</response>
+  </item>
+  <item>
+    <url>https://api.acme-example.com/api/fetch?url=https://example.org/logo.png</url>
+    <host>api.acme-example.com</host>
+    <method>GET</method>
+    <path>/api/fetch?url=https://example.org/logo.png</path>
+    <status>200</status>
+    <request base64="true">R0VUIC9hcGkvZmV0Y2g/dXJsPWh0dHBzOi8vZXhhbXBsZS5vcmcvbG9nby5wbmcgSFRUUC8xLjENCkhvc3Q6IGFwaS5hY21lLWV4YW1wbGUuY29tDQpBdXRob3JpemF0aW9uOiBCZWFyZXIgdXNlckEtdG9rZW4NCg0K</request>
+    <response base64="true">SFRUUC8xLjEgMjAwIE9LDQpDb250ZW50LVR5cGU6IGltYWdlL3BuZw0KDQo8YmluYXJ5IGltYWdlIGRhdGE+</response>
+  </item>
+  <item>
+    <url>https://app.acme-example.com/login?next=https://example.org/welcome</url>
+    <host>app.acme-example.com</host>
+    <method>GET</method>
+    <path>/login?next=https://example.org/welcome</path>
+    <status>302</status>
+    <request base64="true">R0VUIC9sb2dpbj9uZXh0PWh0dHBzOi8vZXhhbXBsZS5vcmcvd2VsY29tZSBIVFRQLzEuMQ0KSG9zdDogYXBwLmFjbWUtZXhhbXBsZS5jb20NCg0K</request>
+    <response base64="true">SFRUUC8xLjEgMzAyIEZvdW5kDQpMb2NhdGlvbjogaHR0cHM6Ly9leGFtcGxlLm9yZy93ZWxjb21lDQoNCg==</response>
+  </item>
+  <item>
+    <url>https://api.acme-example.com/api/profile</url>
+    <host>api.acme-example.com</host>
+    <method>GET</method>
+    <path>/api/profile</path>
+    <status>200</status>
+    <request base64="true">R0VUIC9hcGkvcHJvZmlsZSBIVFRQLzEuMQ0KSG9zdDogYXBpLmFjbWUtZXhhbXBsZS5jb20NCkF1dGhvcml6YXRpb246IEJlYXJlciBleUpoYkdjaU9pQWlibTl1WlNJc0lDSjBlWEFpT2lBaVNsZFVJbjAuZXlKMWMyVnlJam9nSW1KdllpSXNJQ0p5YjJ4bElqb2dJblZ6WlhJaWZRLg0KDQo=</request>
+    <response base64="true">SFRUUC8xLjEgMjAwIE9LDQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2pzb24NCg0KeyJ1c2VyIjoiYm9iIiwicm9sZSI6InVzZXIifQ==</response>
+  </item>
+</items>
